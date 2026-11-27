@@ -1,4 +1,4 @@
-# Evento — UIU Event Management System (Full-Stack PHP + MySQL + HTML + CSS + JS)
+# Evento — Event Management System (Full-Stack PHP + MySQL + HTML + CSS + JS)
 
 ## Quick Setup (XAMPP / WAMP / Laragon)
 1. Extract the `evento/` folder into your server root (e.g., `C:\xampp\htdocs\evento`).
